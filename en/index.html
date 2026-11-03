@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taha Kerem Eriş | Software and Systems Engineer</title>
+  <meta name="description" content="Computer engineer Taha Kerem Eriş: .NET and Node.js backends, iOS reverse engineering, embedded systems and FPGA. Try the 3D propeller with real hydrodynamics.">
+  <meta name="author" content="Taha Kerem Eriş">
+  <meta name="theme-color" content="#84291a">
+  <link rel="canonical" href="https://tahakerem.dev/en/">
+  <link rel="alternate" hreflang="tr" href="https://tahakerem.dev/">
+  <link rel="alternate" hreflang="en" href="https://tahakerem.dev/en/">
+  <link rel="alternate" hreflang="x-default" href="https://tahakerem.dev/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Taha Kerem Eriş">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:url" content="https://tahakerem.dev/en/">
+  <meta property="og:title" content="Taha Kerem Eriş | Software and Systems Engineer">
+  <meta property="og:description" content="I work on web systems, embedded systems and iOS reverse engineering. Try the 3D propeller with real hydrodynamics.">
+  <meta property="og:image" content="https://tahakerem.dev/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The name Taha Kerem Eriş painted on a red ship's hull, with a bronze propeller half in the water below it">
+  <meta property="profile:first_name" content="Taha Kerem">
+  <meta property="profile:last_name" content="Eriş">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil:wght@700;800;900&family=Big+Shoulders:wght@600;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="modulepreload" href="/assets/site.js">
+  <link rel="modulepreload" href="/assets/propeller.js">
+  <link rel="modulepreload" href="/assets/bseries.js">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://tahakerem.dev/#person",
+        "name": "Taha Kerem Eriş",
+        "url": "https://tahakerem.dev/en/",
+        "image": "https://tahakerem.dev/assets/portrait.png",
+        "email": "mailto:tahakeremeris@hotmail.com",
+        "jobTitle": "Computer Engineer",
+        "description": "Computer engineer working on enterprise web systems, backends, iOS reverse engineering and embedded systems.",
+        "address": { "@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Fenerbahçe University", "url": "https://www.fbu.edu.tr/" },
+        "knowsLanguage": ["tr", "en"],
+        "knowsAbout": [".NET", "ASP.NET Core", "C#", "Node.js", "PostgreSQL", "MongoDB", "Docker", "Swift", "iOS reverse engineering", "FPGA", "Verilog", "PLC programming", "Python", "Machine learning"],
+        "sameAs": ["https://www.linkedin.com/in/tahakerem/", "https://github.com/TahaKeremEris"]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://tahakerem.dev/en/#page",
+        "url": "https://tahakerem.dev/en/",
+        "name": "Taha Kerem Eriş | Software and Systems Engineer",
+        "inLanguage": "en",
+        "mainEntity": { "@id": "https://tahakerem.dev/#person" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="draft" aria-label="Page sections">
+  <a href="#top">14M<span class="name">Back to top</span></a>
+  <a href="#propeller">12<span class="name">Propeller</span></a>
+  <a href="#layers">10<span class="name">Layers</span></a>
+  <a href="#experience">8<span class="name">Experience</span></a>
+  <a href="#projects">6<span class="name">Projects</span></a>
+  <a href="#education">4<span class="name">Education and off hours</span></a>
+  <a href="#contact">2<span class="name">Contact</span></a>
+</nav>
+
+<div class="stage">
+  <canvas id="prop" aria-hidden="true"></canvas>
+  <img class="prop-fallback" src="/assets/prop-fallback.png" alt="" width="900" height="900" loading="lazy">
+
+  <header class="hero" id="top">
+    <div class="topbar">
+      <a class="mark" href="/en/" aria-label="Taha Kerem Eriş, home">
+        <svg viewBox="0 0 100 50" fill="currentColor" aria-hidden="true">
+          <circle cx="50" cy="25" r="19.5" fill="none" stroke="currentColor" stroke-width="3.6"/>
+          <rect x="10" y="23.2" width="80" height="3.6"/>
+          <path d="M12 7h13v3.4h-4.8V21h-3.4V10.4H12zM75 7h3.4v6.2L84 7h4.2l-6.2 6.7L88.6 21h-4.4l-4.6-5.2-1.2 1.3V21H75z"/>
+        </svg>
+      </a>
+      <nav class="topnav" aria-label="Main menu">
+        <a class="wide" href="#propeller">Propeller</a>
+        <a class="wide" href="#layers">Layers</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="/" lang="tr" hreflang="tr">TR</a>
+      </nav>
+    </div>
+
+    <h1 class="stern-name"><span>TAHA KEREM </span><span>ERİŞ</span></h1>
+    <p class="stern-port" aria-hidden="true">ISTANBUL</p>
+
+    <div class="hero-foot">
+      <p class="hero-intro">I'm a computer engineer. I've built web systems with .NET, done internships on FPGAs and PLCs, and I spend my free time on iOS reverse engineering. I graduated in June 2026 and I'm looking for a job.</p>
+      <div class="hero-actions">
+        <a class="btn" href="/assets/taha-kerem-eris-cv.pdf">Download CV (PDF, Turkish)</a>
+        <a class="link-quiet" href="#propeller">Lower the propeller in</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="dive" aria-hidden="true"></div>
+
+  <main id="main">
+    <section class="instrument" id="propeller" aria-labelledby="propeller-title">
+      <div class="instrument-copy">
+        <h2 class="section-title" id="propeller-title">Propeller calculator</h2>
+        <p class="lede">My family's company, Eriş Pervane, makes ship propellers, and I built its calculation site, pervanehesabi.com. The geometry and numbers for this propeller come from the Wageningen B-series. The calculation runs in your browser and it's drawn with WebGL2. Try changing the values below.</p>
+      </div>
+
+      <div class="orbit" id="orbit" aria-hidden="true"><span>Drag to turn it</span></div>
+
+      <form class="controls" onsubmit="return false" aria-label="Propeller values">
+        <fieldset class="blades">
+          <legend class="blades-label">Blades</legend>
+          <div class="blade-options">
+            <label><input type="radio" name="blades" value="3"><span>3</span></label>
+            <label><input type="radio" name="blades" value="4" checked><span>4</span></label>
+            <label><input type="radio" name="blades" value="5"><span>5</span></label>
+            <label><input type="radio" name="blades" value="6"><span>6</span></label>
+            <label><input type="radio" name="blades" value="7"><span>7</span></label>
+          </div>
+        </fieldset>
+        <div class="control">
+          <label for="pd">Pitch ratio <abbr title="pitch / diameter">P/D</abbr></label>
+          <input type="range" id="pd" min="0.5" max="1.4" step="0.01" value="1">
+          <output for="pd"></output>
+        </div>
+        <div class="control">
+          <label for="ae">Area ratio <abbr title="expanded area / disc area">A<sub>E</sub>/A<sub>0</sub></abbr></label>
+          <input type="range" id="ae" min="0.4" max="1" step="0.01" value="0.7">
+          <output for="ae"></output>
+        </div>
+        <div class="control">
+          <label for="dia">Diameter, m</label>
+          <input type="range" id="dia" min="0.3" max="4" step="0.05" value="1.2">
+          <output for="dia"></output>
+        </div>
+        <div class="control">
+          <label for="rpm">Shaft speed, rpm</label>
+          <input type="range" id="rpm" min="100" max="1500" step="10" value="400">
+          <output for="rpm"></output>
+        </div>
+        <div class="control">
+          <label for="knots">Speed of advance, kn</label>
+          <input type="range" id="knots" min="2" max="30" step="0.5" value="11">
+          <output for="knots"></output>
+        </div>
+      </form>
+      <p class="source">Polynomials and geometry: <a href="https://citeseerx.ist.psu.edu/document?repid=rep1&amp;type=pdf&amp;doi=33effe719f9292950e7f89f1122695256f16a3fe" rel="noopener">Oosterveld and van Oossanen, 1975</a>. Rn = 2×10⁶, sea water. For demonstration only. To choose a propeller for your boat: <a href="https://pervanehesabi.com/" rel="noopener">pervanehesabi.com</a>.</p>
+
+      <div class="instrument-readout">
+        <dl class="readout" aria-live="polite">
+          <div><dt>Thrust</dt><dd><span id="out-thrust"></span><small>kN</small></dd></div>
+          <div><dt>Torque</dt><dd><span id="out-torque"></span><small>kN·m</small></dd></div>
+          <div><dt>Shaft power</dt><dd><span id="out-power"></span><small>kW</small></dd></div>
+          <div><dt>Efficiency</dt><dd><span id="out-eta"></span><small>%</small></dd></div>
+        </dl>
+        <p class="stall" id="stall" role="status"></p>
+
+        <figure class="chart" id="chart" data-text='{"axis":"Advance ratio J","stall":"The propeller produces no thrust at this speed and rpm. Raise the rpm or lower the speed."}'>
+          <svg viewBox="0 0 560 250" role="img" aria-label="Open-water curves for the selected propeller: thrust coefficient, torque coefficient and efficiency against advance ratio."></svg>
+          <div class="chart-tip" hidden></div>
+          <figcaption class="chart-legend">
+            <span><i style="background:#2f9ed0"></i>Thrust coefficient K<sub>T</sub></span>
+            <span><i style="background:#e0568a"></i>Torque coefficient 10K<sub>Q</sub></span>
+            <span><i style="background:#b88a1e"></i>Efficiency η</span>
+          </figcaption>
+        </figure>
+        <details class="chart-table">
+          <summary>See the values as a table</summary>
+          <table>
+            <thead><tr><th scope="col">J</th><th scope="col">K<sub>T</sub></th><th scope="col">10K<sub>Q</sub></th><th scope="col">η</th></tr></thead>
+            <tbody id="chart-rows"></tbody>
+          </table>
+        </details>
+      </div>
+    </section>
+  </main>
+</div>
+
+<section class="band" id="layers" aria-labelledby="layers-title" style="padding-bottom:0">
+  <h2 class="section-title" id="layers-title">From interface to hardware</h2>
+  <p class="band-intro">A summary of what I've done at each layer.</p>
+
+  <div class="strata">
+    <div class="stratum" style="--tone:#14506e">
+      <h3>Product and interface</h3>
+      <div><p>I designed and shipped pervanehesabi.com and erispervane.com from scratch. pervanehesabi.com is a four-language form that calculates a propeller from a boat's data.</p><span class="tools">ASP.NET Core Razor Pages, HTML, Swift</span></div>
+    </div>
+    <div class="stratum" style="--tone:#114560">
+      <h3>Backend</h3>
+      <div><p>I built the server side of those sites and the company's internal ERP modules. I worked on fintech projects at Payco, and built the diabetes app's back end with Node.js microservices.</p><span class="tools">.NET 9, C#, ASP.NET, Node.js</span></div>
+    </div>
+    <div class="stratum" style="--tone:#0f3a52">
+      <h3>Data</h3>
+      <div><p>I designed database schemas for the ERP and stored high-frequency health data without gaps. With my team, I trained a detection model on a 2.3-million-row attack dataset.</p><span class="tools">PostgreSQL, MySQL, MongoDB, Python, scikit-learn</span></div>
+    </div>
+    <div class="stratum" style="--tone:#0d3146">
+      <h3>Infrastructure</h3>
+      <div><p>I ran Eriş Pervane's network and IT systems for six years and set up Docker-based local Linux servers (NAS) for its workflows. At home, my own services run on a low-power Linux box.</p><span class="tools">Docker, Linux, DietPi, network administration</span></div>
+    </div>
+    <div class="stratum" style="--tone:#0b2839">
+      <h3>Operating system</h3>
+      <div><p>I've been taking iOS apart for years: jailbreak methods, tweak development, app reverse engineering and entry-level kernel vulnerability research. I've also helped people with these topics on forums.</p><span class="tools">iOS, Swift, closed API analysis</span></div>
+    </div>
+    <div class="stratum" style="--tone:#09202e">
+      <h3>Embedded and automation</h3>
+      <div><p>At A Grup I did R&amp;D on microcontrollers and FPGAs, and worked on motor drivers, PLC and servo integration and motion control. I learned PLC programming at Batek Makine.</p><span class="tools">C, FPGA, Siemens SIMATIC, TIA Portal, Factory I/O</span></div>
+    </div>
+    <div class="stratum" style="--tone:#071924">
+      <h3>Hardware</h3>
+      <div><p>On FB-CPU, we designed a processor at RTL level with state machines. As a hobby, I do RLC circuit analysis and build audio systems with components I choose myself.</p><span class="tools">Verilog, circuit analysis, DSP</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Artificial intelligence" style="padding-top:clamp(2rem,5vh,3rem);padding-bottom:0">
+  <p class="also"><strong>AI</strong>I attended deep learning bootcamps and used machine learning in my projects: predicting risk from a glucose sensor, classifying city sounds, detecting attacks in network traffic. I work with Python and AI agents.</p>
+</section>
+
+<section class="band" id="experience" aria-labelledby="experience-title">
+  <h2 class="section-title" id="experience-title">Experience</h2>
+  <ol class="log">
+    <li>
+      <div><time>Nov 2019 – Nov 2025</time><span class="where">Kocaeli</span></div>
+      <div>
+        <h3>Eriş Pervane<span class="role">IT and software specialist</span></h3>
+        <p>I ran the company's digital transformation, network and IT systems end to end. I moved a 25-year-old ship propeller calculation project to a modern architecture with .NET 9 and Razor Pages. I also built ERP modules, PostgreSQL and MySQL schemas and system integrations for internal processes.</p>
+      </div>
+    </li>
+    <li>
+      <div><time>Aug – Sep 2025</time><span class="where">Istanbul</span></div>
+      <div>
+        <h3>A Grup Şirketler<span class="role">Embedded systems intern</span></h3>
+        <p>I did hands-on R&amp;D on microcontrollers and FPGAs. I contributed to industrial motor drivers, PLC and servo integration and motion control, and worked on integrating robotic hardware with low-level software.</p>
+      </div>
+    </li>
+    <li>
+      <div><time>Jun – Jul 2025</time><span class="where">Istanbul</span></div>
+      <div>
+        <h3>Payco Electronic Money and Payment Services<span class="role">Software intern</span></h3>
+        <p>I worked on enterprise fintech projects with C#, .NET and ASP.NET. I gained experience containerising and deploying microservices with Docker, improved content management systems and followed Agile processes in JIRA.</p>
+      </div>
+    </li>
+    <li>
+      <div><time>2018 – 2020</time><span class="where">Kocaeli</span></div>
+      <div>
+        <h3>Batek Makine<span class="role">Automation intern</span></h3>
+        <p>I learned basic PLC programming with Siemens SIMATIC and TIA Portal. I modelled and tested industrial workflows in Factory I/O, and studied RPA solutions and production line control on site.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="band" id="projects" aria-labelledby="projects-title" style="padding-top:clamp(1rem,3vh,2rem)">
+  <h2 class="section-title" id="projects-title">Projects</h2>
+
+  <article class="feature">
+    <div>
+      <span class="kicker">Graduation project, since 2025</span>
+      <h3>A native iOS app for AI-assisted diabetes management</h3>
+      <ul>
+        <li>Reads live data from a continuous glucose monitor (CGM) through APIs I reverse engineered.</li>
+        <li>Studies past trends and predicts hypoglycaemia and hyperglycaemia risk ahead of time.</li>
+        <li>Runs OpenAPS, the open-source artificial pancreas algorithm, inside the app. A carb counting module lays the groundwork for insulin dose calculation.</li>
+        <li>Keeps critical health data flowing in the background with Node.js microservices and MongoDB.</li>
+      </ul>
+    </div>
+    <figure class="glucose">
+      <svg viewBox="0 0 560 270" role="img" aria-label="Illustrative glucose chart: the value is falling, and the app forecasts a risk of dropping below 70 mg/dL within the next hour.">
+        <rect x="44" y="77" width="500" height="121" fill="#14506e" opacity=".55"/>
+        <line x1="44" x2="544" y1="242" y2="242" stroke="#f7f3ea" stroke-opacity=".42"/>
+        <text x="38" y="81" text-anchor="end">180</text>
+        <text x="38" y="202" text-anchor="end">70</text>
+        <text x="536" y="95" text-anchor="end">Target range, mg/dL</text>
+        <path d="M44 118 L80 104 L116 92 L152 88 L188 98 L224 116 L260 134 L296 148 L332 160 L368 168" fill="none" stroke="#f7f3ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M368 168 L404 180 L440 192 L476 204 L512 216" fill="none" stroke="#e2ac5f" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+        <circle cx="368" cy="168" r="5" fill="#f7f3ea" stroke="#0c2a3e" stroke-width="2"/>
+        <circle cx="512" cy="216" r="5" fill="#e2ac5f" stroke="#0c2a3e" stroke-width="2"/>
+        <line x1="368" x2="368" y1="168" y2="242" stroke="#f7f3ea" stroke-opacity=".42" stroke-dasharray="3 4"/>
+        <text class="now" x="368" y="261" text-anchor="middle">Now</text>
+        <text x="44" y="261">3 hours ago</text>
+        <text x="540" y="261" text-anchor="end">In 1 hour</text>
+        <text class="now" x="505" y="237" text-anchor="end">Low glucose risk</text>
+      </svg>
+      <figcaption class="glucose-note">Illustrative chart, not real data.</figcaption>
+    </figure>
+  </article>
+
+  <ul class="works">
+    <li>
+      <h3>pervanehesabi.com and erispervane.com</h3>
+      <p>A calculation form that works out a suitable propeller from boat and engine data, and the company's website. Both are live.</p>
+      <p class="links"><a href="https://pervanehesabi.com/" rel="noopener">pervanehesabi.com</a><a href="https://erispervane.com/" rel="noopener">erispervane.com</a></p>
+    </li>
+    <li>
+      <h3>FB-CPU</h3>
+      <p>A 9-instruction von Neumann processor written in Verilog: 10-bit data, 6-bit address, 64 words of RAM. It runs programs written in machine language. <span class="team">Team project.</span></p>
+      <p class="links"><a href="https://github.com/TahaKeremEris/FB_CPU" rel="noopener">Source code</a><a href="https://youtu.be/NsL_BfjbCac" rel="noopener">Demo video</a></p>
+    </li>
+    <li>
+      <h3>IoT attack detection</h3>
+      <p>A stacking model on a 2.3-million-row sample of the CIC IoT 2023 dataset. Overall accuracy is 98.57%, near perfect on DDoS and Mirai. Sensitivity drops on rare attacks like SQL injection and XSS. <span class="team">Team project.</span></p>
+      <p class="links"><a href="https://github.com/TahaKeremEris/Group-5-CIC-IoT-dataset-2023-project-FBU" rel="noopener">Source code</a></p>
+    </li>
+    <li>
+      <h3>5G on iOS 15</h3>
+      <p>Türk Telekom's official 5G support arrived with iOS 16.4. I patched the carrier bundle to turn on the 5G settings on iOS 15, and shared the steps on GitHub.</p>
+      <p class="links"><a href="https://github.com/TahaKeremEris/ios-15-5g-carrier-enabler" rel="noopener">Guide and file</a></p>
+    </li>
+    <li>
+      <h3>City sound classification</h3>
+      <p>We classified city sounds with a CNN at the Koç Holding Deep Learning Bootcamp. <span class="team">Team project.</span></p>
+      <p class="links"><a href="https://github.com/TahaKeremEris/urbansoundsclassification" rel="noopener">Source code</a></p>
+    </li>
+  </ul>
+</section>
+
+<section class="band" id="education" aria-label="Education and off hours" style="padding-top:clamp(1rem,3vh,2rem)">
+  <div class="split">
+    <div>
+      <h2 class="section-title">Education</h2>
+      <ul class="study">
+        <li><h3>Fenerbahçe University</h3><p>Computer Engineering (taught in English), 2021 – 2026</p></li>
+        <li><h3>Global AI Hub</h3><p>Deep Learning Bootcamp, 2022</p></li>
+        <li><h3>Work and Travel, USA</h3><p>June – October 2024. I took on responsibility in a fast-paced, multicultural job.</p></li>
+        <li><h3>Languages</h3><p>Turkish, native. English: B2 listening and reading, B1 speaking and writing.</p></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="section-title">Off hours</h2>
+      <div class="off">
+        <div class="portrait"><img src="/assets/portrait.png" alt="Portrait of Taha Kerem Eriş" width="250" height="250" loading="lazy"></div>
+        <div>
+          <p>I like working on my car in the garage: I've fitted a strut brace and tried performance software.</p>
+          <p>My desk has a DAC and an amp, I modify passive speakers and play with DSP. I build my own electronics projects too.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="keel" id="contact">
+  <h2>You can reach me here.</h2>
+  <a class="email" href="mailto:tahakeremeris@hotmail.com">tahakeremeris@hotmail.com</a>
+  <div class="contact-links">
+    <a class="btn" href="/assets/taha-kerem-eris-cv.pdf">Download CV (PDF, Turkish)</a>
+    <a href="https://www.linkedin.com/in/tahakerem/" rel="me noopener">LinkedIn</a>
+    <a href="https://github.com/TahaKeremEris" rel="me noopener">GitHub</a>
+  </div>
+  <div class="colophon">
+    <span>© <span data-year>2026</span> Taha Kerem Eriş</span>
+    <span>Built with HTML, CSS and WebGL2. <a href="https://github.com/TahaKeremEris/TahaKeremEris.github.io" rel="noopener">Source code</a></span>
+  </div>
+</footer>
+
+<noscript><style>.dive{display:none}.hero{position:relative}.controls,.instrument-readout{display:none}.instrument{min-height:0;background:var(--deep)}</style></noscript>
+<script type="module" src="/assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taha Kerem Eriş | Yazılım ve Sistem Mühendisi</title>
+  <meta name="description" content="Bilgisayar mühendisi Taha Kerem Eriş: .NET ve Node.js backend, iOS tersine mühendislik, gömülü sistemler ve FPGA. Sitede gerçek hesaplı 3B pervaneyi dene.">
+  <meta name="author" content="Taha Kerem Eriş">
+  <meta name="theme-color" content="#84291a">
+  <link rel="canonical" href="https://tahakerem.dev/">
+  <link rel="alternate" hreflang="tr" href="https://tahakerem.dev/">
+  <link rel="alternate" hreflang="en" href="https://tahakerem.dev/en/">
+  <link rel="alternate" hreflang="x-default" href="https://tahakerem.dev/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Taha Kerem Eriş">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:url" content="https://tahakerem.dev/">
+  <meta property="og:title" content="Taha Kerem Eriş | Yazılım ve Sistem Mühendisi">
+  <meta property="og:description" content="Web sistemleri, gömülü sistemler ve iOS tersine mühendislik üzerine çalışıyorum. Sitede gerçek hesaplı 3B pervaneyi dene.">
+  <meta property="og:image" content="https://tahakerem.dev/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kırmızı gemi gövdesine yazılmış Taha Kerem Eriş adı ve altında yarısı suda bronz pervane">
+  <meta property="profile:first_name" content="Taha Kerem">
+  <meta property="profile:last_name" content="Eriş">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil:wght@700;800;900&family=Big+Shoulders:wght@600;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="modulepreload" href="/assets/site.js">
+  <link rel="modulepreload" href="/assets/propeller.js">
+  <link rel="modulepreload" href="/assets/bseries.js">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://tahakerem.dev/#person",
+        "name": "Taha Kerem Eriş",
+        "url": "https://tahakerem.dev/",
+        "image": "https://tahakerem.dev/assets/portrait.png",
+        "email": "mailto:tahakeremeris@hotmail.com",
+        "jobTitle": "Bilgisayar Mühendisi",
+        "description": "Kurumsal web sistemleri, backend, iOS tersine mühendislik ve gömülü sistemler üzerine çalışan bilgisayar mühendisi.",
+        "address": { "@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Fenerbahçe Üniversitesi", "url": "https://www.fbu.edu.tr/" },
+        "knowsLanguage": ["tr", "en"],
+        "knowsAbout": [".NET", "ASP.NET Core", "C#", "Node.js", "PostgreSQL", "MongoDB", "Docker", "Swift", "iOS tersine mühendislik", "FPGA", "Verilog", "PLC programlama", "Python", "Makine öğrenmesi"],
+        "sameAs": ["https://www.linkedin.com/in/tahakerem/", "https://github.com/TahaKeremEris"]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://tahakerem.dev/#page",
+        "url": "https://tahakerem.dev/",
+        "name": "Taha Kerem Eriş | Yazılım ve Sistem Mühendisi",
+        "inLanguage": "tr",
+        "mainEntity": { "@id": "https://tahakerem.dev/#person" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://tahakerem.dev/#site",
+        "url": "https://tahakerem.dev/",
+        "name": "Taha Kerem Eriş",
+        "inLanguage": ["tr", "en"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<nav class="draft" aria-label="Sayfa bölümleri">
+  <a href="#top">14M<span class="name">Başa dön</span></a>
+  <a href="#pervane">12<span class="name">Pervane</span></a>
+  <a href="#katmanlar">10<span class="name">Katmanlar</span></a>
+  <a href="#deneyim">8<span class="name">Deneyim</span></a>
+  <a href="#projeler">6<span class="name">Projeler</span></a>
+  <a href="#okul">4<span class="name">Eğitim ve mesai dışı</span></a>
+  <a href="#iletisim">2<span class="name">İletişim</span></a>
+</nav>
+
+<div class="stage">
+  <canvas id="prop" aria-hidden="true"></canvas>
+  <img class="prop-fallback" src="/assets/prop-fallback.png" alt="" width="900" height="900" loading="lazy">
+
+  <header class="hero" id="top">
+    <div class="topbar">
+      <a class="mark" href="/" aria-label="Taha Kerem Eriş, ana sayfa">
+        <svg viewBox="0 0 100 50" fill="currentColor" aria-hidden="true">
+          <circle cx="50" cy="25" r="19.5" fill="none" stroke="currentColor" stroke-width="3.6"/>
+          <rect x="10" y="23.2" width="80" height="3.6"/>
+          <path d="M12 7h13v3.4h-4.8V21h-3.4V10.4H12zM75 7h3.4v6.2L84 7h4.2l-6.2 6.7L88.6 21h-4.4l-4.6-5.2-1.2 1.3V21H75z"/>
+        </svg>
+      </a>
+      <nav class="topnav" aria-label="Ana menü">
+        <a class="wide" href="#pervane">Pervane</a>
+        <a class="wide" href="#katmanlar">Katmanlar</a>
+        <a href="#deneyim">Deneyim</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="/en/" lang="en" hreflang="en">EN</a>
+      </nav>
+    </div>
+
+    <h1 class="stern-name"><span>TAHA KEREM </span><span>ERİŞ</span></h1>
+    <p class="stern-port" aria-hidden="true">İSTANBUL</p>
+
+    <div class="hero-foot">
+      <p class="hero-intro">Bilgisayar mühendisiyim. .NET ile web sistemleri geliştirdim, FPGA ve PLC üzerine staj yaptım, boş zamanlarımda iOS tersine mühendisliğiyle uğraşıyorum. Haziran 2026'da mezun oldum, iş arıyorum.</p>
+      <div class="hero-actions">
+        <a class="btn" href="/assets/taha-kerem-eris-cv.pdf">CV'yi indir (PDF)</a>
+        <a class="link-quiet" href="#pervane">Pervaneyi suya indir</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="dive" aria-hidden="true"></div>
+
+  <main id="main">
+    <section class="instrument" id="pervane" aria-labelledby="pervane-baslik">
+      <div class="instrument-copy">
+        <h2 class="section-title" id="pervane-baslik">Pervane hesabı</h2>
+        <p class="lede">Aile şirketimiz Eriş Pervane gemi pervanesi üretiyor, hesap sitesi pervanehesabi.com'u da ben yazdım. Bu pervanenin geometrisi ve değerleri Wageningen B serisinden geliyor. Hesap tarayıcında yapılıyor, çizim için WebGL2 kullanılıyor. Aşağıdaki değerleri değiştirip deneyebilirsin.</p>
+      </div>
+
+      <div class="orbit" id="orbit" aria-hidden="true"><span>Sürükle, çevir</span></div>
+
+        <form class="controls" onsubmit="return false" aria-label="Pervane değerleri">
+          <fieldset class="blades">
+            <legend class="blades-label">Kanat sayısı</legend>
+            <div class="blade-options">
+              <label><input type="radio" name="blades" value="3"><span>3</span></label>
+              <label><input type="radio" name="blades" value="4" checked><span>4</span></label>
+              <label><input type="radio" name="blades" value="5"><span>5</span></label>
+              <label><input type="radio" name="blades" value="6"><span>6</span></label>
+              <label><input type="radio" name="blades" value="7"><span>7</span></label>
+            </div>
+          </fieldset>
+          <div class="control">
+            <label for="pd">Hatve oranı <abbr title="hatve / çap">P/D</abbr></label>
+            <input type="range" id="pd" min="0.5" max="1.4" step="0.01" value="1">
+            <output for="pd"></output>
+          </div>
+          <div class="control">
+            <label for="ae">Alan oranı <abbr title="açınım alanı / disk alanı">A<sub>E</sub>/A<sub>0</sub></abbr></label>
+            <input type="range" id="ae" min="0.4" max="1" step="0.01" value="0.7">
+            <output for="ae"></output>
+          </div>
+          <div class="control">
+            <label for="dia">Çap, m</label>
+            <input type="range" id="dia" min="0.3" max="4" step="0.05" value="1.2">
+            <output for="dia"></output>
+          </div>
+          <div class="control">
+            <label for="rpm">Devir, d/dk</label>
+            <input type="range" id="rpm" min="100" max="1500" step="10" value="400">
+            <output for="rpm"></output>
+          </div>
+          <div class="control">
+            <label for="knots">İlerleme hızı, knot</label>
+            <input type="range" id="knots" min="2" max="30" step="0.5" value="11">
+            <output for="knots"></output>
+          </div>
+        </form>
+        <p class="source">Polinomlar ve geometri: <a href="https://citeseerx.ist.psu.edu/document?repid=rep1&amp;type=pdf&amp;doi=33effe719f9292950e7f89f1122695256f16a3fe" rel="noopener">Oosterveld ve van Oossanen, 1975</a>. Rn = 2×10⁶, deniz suyu. Sadece tanıtım için. Teknene pervane seçeceksen: <a href="https://pervanehesabi.com/" rel="noopener">pervanehesabi.com</a>.</p>
+
+      <div class="instrument-readout">
+        <dl class="readout" aria-live="polite">
+          <div><dt>İtme</dt><dd><span id="out-thrust"></span><small>kN</small></dd></div>
+          <div><dt>Tork</dt><dd><span id="out-torque"></span><small>kN·m</small></dd></div>
+          <div><dt>Şaft gücü</dt><dd><span id="out-power"></span><small>kW</small></dd></div>
+          <div><dt>Verim</dt><dd><span id="out-eta"></span><small>%</small></dd></div>
+        </dl>
+        <p class="stall" id="stall" role="status"></p>
+
+        <figure class="chart" id="chart" data-text='{"axis":"İlerleme katsayısı J","stall":"Bu hız ve devirde pervane itme üretmiyor. Devri artır ya da hızı düşür."}'>
+          <svg viewBox="0 0 560 250" role="img" aria-label="Seçilen pervane için açık su eğrileri: itme katsayısı, tork katsayısı ve verim, ilerleme katsayısına göre."></svg>
+          <div class="chart-tip" hidden></div>
+          <figcaption class="chart-legend">
+            <span><i style="background:#2f9ed0"></i>İtme katsayısı K<sub>T</sub></span>
+            <span><i style="background:#e0568a"></i>Tork katsayısı 10K<sub>Q</sub></span>
+            <span><i style="background:#b88a1e"></i>Verim η</span>
+          </figcaption>
+        </figure>
+        <details class="chart-table">
+          <summary>Değerleri tablo olarak gör</summary>
+          <table>
+            <thead><tr><th scope="col">J</th><th scope="col">K<sub>T</sub></th><th scope="col">10K<sub>Q</sub></th><th scope="col">η</th></tr></thead>
+            <tbody id="chart-rows"></tbody>
+          </table>
+        </details>
+      </div>
+    </section>
+  </main>
+</div>
+
+<section class="band" id="katmanlar" aria-labelledby="katmanlar-baslik" style="padding-bottom:0">
+  <h2 class="section-title" id="katmanlar-baslik">Arayüzden donanıma</h2>
+  <p class="band-intro">Hangi katmanda ne yaptığımın özeti.</p>
+
+  <div class="strata">
+    <div class="stratum" style="--tone:#14506e">
+      <h3>Ürün ve arayüz</h3>
+      <div><p>pervanehesabi.com ve erispervane.com'u sıfırdan tasarlayıp yayına aldım. pervanehesabi.com, tekne bilgilerinden pervane hesabı yapan dört dilli bir form.</p><span class="tools">ASP.NET Core Razor Pages, HTML, Swift</span></div>
+    </div>
+    <div class="stratum" style="--tone:#114560">
+      <h3>Backend</h3>
+      <div><p>Aynı sitelerin sunucu tarafı ve şirket içi ERP modülleri benden çıktı. Payco'da fintech projelerinde çalıştım. Diyabet uygulamasının arka planını Node.js mikroservisleriyle kurdum.</p><span class="tools">.NET 9, C#, ASP.NET, Node.js</span></div>
+    </div>
+    <div class="stratum" style="--tone:#0f3a52">
+      <h3>Veri</h3>
+      <div><p>ERP için veri tabanı şemaları tasarladım. Yüksek frekanslı sağlık verisini kesintisiz depoladım. 2,3 milyon satırlık bir saldırı veri setinden tespit modeli eğittik.</p><span class="tools">PostgreSQL, MySQL, MongoDB, Python, scikit-learn</span></div>
+    </div>
+    <div class="stratum" style="--tone:#0d3146">
+      <h3>Altyapı</h3>
+      <div><p>Eriş Pervane'nin ağını ve bilişim sistemlerini altı yıl yönettim. İş akışları için Docker tabanlı yerel Linux sunucuları (NAS) kurdum. Evde de düşük güçlü bir Linux kutusunda kendi servislerimi çalıştırıyorum.</p><span class="tools">Docker, Linux, DietPi, ağ yönetimi</span></div>
+    </div>
+    <div class="stratum" style="--tone:#0b2839">
+      <h3>İşletim sistemi</h3>
+      <div><p>iOS'un iç yapısını yıllardır kurcalıyorum: jailbreak yöntemleri, tweak geliştirme, uygulama tersine mühendisliği, temel düzeyde çekirdek açığı araştırması. Forumlarda bu konularda insanlara yardım ettim.</p><span class="tools">iOS, Swift, kapalı API analizi</span></div>
+    </div>
+    <div class="stratum" style="--tone:#09202e">
+      <h3>Gömülü ve otomasyon</h3>
+      <div><p>A Grup'ta mikrodenetleyici ve FPGA üzerinde Ar-Ge yaptım; motor sürücüleri, PLC ve servo entegrasyonu, hareket kontrolü üzerinde çalıştım. Batek Makine'de PLC programlamayı öğrendim.</p><span class="tools">C, FPGA, Siemens SIMATIC, TIA Portal, Factory I/O</span></div>
+    </div>
+    <div class="stratum" style="--tone:#071924">
+      <h3>Donanım</h3>
+      <div><p>FB-CPU'da işlemciyi durum makineleriyle RTL seviyesinde tasarladık. Hobi tarafında RLC devre analizi yapıyor, bileşenlerini kendim seçtiğim ses sistemleri kuruyorum.</p><span class="tools">Verilog, devre analizi, DSP</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Yapay zekâ" style="padding-top:clamp(2rem,5vh,3rem);padding-bottom:0">
+  <p class="also"><strong>Yapay zekâ</strong>Derin öğrenme bootcamp'lerine katıldım, makine öğrenmesini projelerimde kullandım: glikoz sensöründen risk tahmini, şehir seslerini sınıflandırma, ağ trafiğinden saldırı tespiti. Python ve AI agent'larla çalışıyorum.</p>
+</section>
+
+<section class="band" id="deneyim" aria-labelledby="deneyim-baslik">
+  <h2 class="section-title" id="deneyim-baslik">Deneyim</h2>
+  <ol class="log">
+    <li>
+      <div><time>Kas 2019 – Kas 2025</time><span class="where">Kocaeli</span></div>
+      <div>
+        <h3>Eriş Pervane<span class="role">BT ve yazılım uzmanı</span></h3>
+        <p>Şirketin dijital dönüşümünü, ağını ve bilişim sistemlerini uçtan uca yönettim. Gemi pervanesi hesabı yapan 25 yıllık projeyi .NET 9 ve Razor Pages ile modern bir mimariye taşıdım. Şirket içi süreçler için ERP modülleri, PostgreSQL ve MySQL şemaları ve sistem entegrasyonları geliştirdim.</p>
+      </div>
+    </li>
+    <li>
+      <div><time>Ağu – Eyl 2025</time><span class="where">İstanbul</span></div>
+      <div>
+        <h3>A Grup Şirketler<span class="role">Gömülü sistemler stajyeri</span></h3>
+        <p>Mikrodenetleyici ve FPGA üzerinde uygulamalı Ar-Ge yaptım. Endüstriyel motor sürücüleri, PLC ve servo entegrasyonu, hareket kontrolü süreçlerine katkı verdim. Robotik donanımla alt seviye yazılımın entegrasyonunda çalıştım.</p>
+      </div>
+    </li>
+    <li>
+      <div><time>Haz – Tem 2025</time><span class="where">İstanbul</span></div>
+      <div>
+        <h3>Payco Elektronik Para ve Ödeme Hizmetleri<span class="role">Yazılım stajyeri</span></h3>
+        <p>C#, .NET ve ASP.NET ile kurumsal fintech projelerinde çalıştım. Mikroservislerin Docker ile konteynerleştirilmesini ve dağıtımını deneyimledim. İçerik yönetim sistemlerini iyileştirdim, Agile süreçleri JIRA üzerinden takip ettim.</p>
+      </div>
+    </li>
+    <li>
+      <div><time>2018 – 2020</time><span class="where">Kocaeli</span></div>
+      <div>
+        <h3>Batek Makine<span class="role">Otomasyon stajyeri</span></h3>
+        <p>Siemens SIMATIC ve TIA Portal ile temel PLC programlama öğrendim. Endüstriyel iş akışlarını Factory I/O'da modelleyip test ettim, RPA çözümlerini ve üretim hattı kontrolünü yerinde inceledim.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="band" id="projeler" aria-labelledby="projeler-baslik" style="padding-top:clamp(1rem,3vh,2rem)">
+  <h2 class="section-title" id="projeler-baslik">Projeler</h2>
+
+  <article class="feature">
+    <div>
+      <span class="kicker">Mezuniyet projesi, 2025'ten beri</span>
+      <h3>Yapay zekâ destekli diyabet yönetimi için native iOS uygulaması</h3>
+      <ul>
+        <li>Sürekli glikoz ölçüm cihazının (CGM) anlık verisini, tersine mühendislikle çözdüğüm API'ler üzerinden alıyor.</li>
+        <li>Geçmiş trendleri inceleyip hipoglisemi ve hiperglisemi riskini önceden tahmin ediyor.</li>
+        <li>Açık kaynak yapay pankreas algoritması OpenAPS uygulamanın içinde çalışıyor. Karbonhidrat sayımı modülü insülin dozu hesabına temel oluşturuyor.</li>
+        <li>Kritik sağlık verisi arka planda Node.js mikroservisleri ve MongoDB ile kesintisiz yönetiliyor.</li>
+      </ul>
+    </div>
+    <figure class="glucose">
+      <svg viewBox="0 0 560 270" role="img" aria-label="Temsili glikoz grafiği: değer düşüş eğiliminde, uygulama önümüzdeki bir saat için 70 mg/dL altına inme riski öngörüyor.">
+        <rect x="44" y="77" width="500" height="121" fill="#14506e" opacity=".55"/>
+        <line x1="44" x2="544" y1="242" y2="242" stroke="#f7f3ea" stroke-opacity=".42"/>
+        <text x="38" y="81" text-anchor="end">180</text>
+        <text x="38" y="202" text-anchor="end">70</text>
+        <text x="536" y="95" text-anchor="end">Hedef aralık, mg/dL</text>
+        <path d="M44 118 L80 104 L116 92 L152 88 L188 98 L224 116 L260 134 L296 148 L332 160 L368 168" fill="none" stroke="#f7f3ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M368 168 L404 180 L440 192 L476 204 L512 216" fill="none" stroke="#e2ac5f" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+        <circle cx="368" cy="168" r="5" fill="#f7f3ea" stroke="#0c2a3e" stroke-width="2"/>
+        <circle cx="512" cy="216" r="5" fill="#e2ac5f" stroke="#0c2a3e" stroke-width="2"/>
+        <line x1="368" x2="368" y1="168" y2="242" stroke="#f7f3ea" stroke-opacity=".42" stroke-dasharray="3 4"/>
+        <text class="now" x="368" y="261" text-anchor="middle">Şimdi</text>
+        <text x="44" y="261">3 saat önce</text>
+        <text x="540" y="261" text-anchor="end">1 saat sonra</text>
+        <text class="now" x="505" y="237" text-anchor="end">Düşük şeker riski</text>
+      </svg>
+      <figcaption class="glucose-note">Grafik temsilidir, veriler gerçek değil.</figcaption>
+    </figure>
+  </article>
+
+  <ul class="works">
+    <li>
+      <h3>pervanehesabi.com ve erispervane.com</h3>
+      <p>Tekne ve motor bilgisinden uygun pervaneyi çıkaran hesap formu ve firmanın kurumsal sitesi. İkisi de yayında.</p>
+      <p class="links"><a href="https://pervanehesabi.com/" rel="noopener">pervanehesabi.com</a><a href="https://erispervane.com/" rel="noopener">erispervane.com</a></p>
+    </li>
+    <li>
+      <h3>FB-CPU</h3>
+      <p>Verilog ile yazılmış, 9 komutlu von Neumann işlemci: 10 bit veri, 6 bit adres, 64 kelime RAM. Makine diliyle yazılan programları çalıştırıyor. <span class="team">Takım projesi.</span></p>
+      <p class="links"><a href="https://github.com/TahaKeremEris/FB_CPU" rel="noopener">Kaynak kodu</a><a href="https://youtu.be/NsL_BfjbCac" rel="noopener">Tanıtım videosu</a></p>
+    </li>
+    <li>
+      <h3>IoT saldırı tespiti</h3>
+      <p>CIC IoT 2023 veri setinin 2,3 milyon satırlık örneklemi üzerinde stacking modeli. Genel doğruluk %98,57, DDoS ve Mirai'de neredeyse kusursuz. SQL injection ve XSS gibi nadir saldırılarda duyarlılık düşüyor. <span class="team">Takım projesi.</span></p>
+      <p class="links"><a href="https://github.com/TahaKeremEris/Group-5-CIC-IoT-dataset-2023-project-FBU" rel="noopener">Kaynak kodu</a></p>
+    </li>
+    <li>
+      <h3>iOS 15'te 5G</h3>
+      <p>Türk Telekom'un resmi 5G desteği iOS 16.4 ile geldi. Operatör paketini yamalayıp 5G ayarlarını iOS 15'te açtım, adımları GitHub'da paylaştım.</p>
+      <p class="links"><a href="https://github.com/TahaKeremEris/ios-15-5g-carrier-enabler" rel="noopener">Rehber ve dosya</a></p>
+    </li>
+    <li>
+      <h3>Şehir sesleri sınıflandırma</h3>
+      <p>Koç Holding Derin Öğrenme Bootcamp'inde şehir seslerini CNN ile sınıflandırdık. <span class="team">Takım projesi.</span></p>
+      <p class="links"><a href="https://github.com/TahaKeremEris/urbansoundsclassification" rel="noopener">Kaynak kodu</a></p>
+    </li>
+  </ul>
+</section>
+
+<section class="band" id="okul" aria-label="Eğitim ve mesai dışı" style="padding-top:clamp(1rem,3vh,2rem)">
+  <div class="split">
+    <div>
+      <h2 class="section-title">Eğitim</h2>
+      <ul class="study">
+        <li><h3>Fenerbahçe Üniversitesi</h3><p>Bilgisayar Mühendisliği (İngilizce), 2021 – 2026</p></li>
+        <li><h3>Global AI Hub</h3><p>Deep Learning Bootcamp, 2022</p></li>
+        <li><h3>Work and Travel, ABD</h3><p>Haziran – Ekim 2024. Çok kültürlü, yoğun tempolu bir işte sorumluluk aldım.</p></li>
+        <li><h3>Dil</h3><p>Türkçe ana dil. İngilizce: dinleme ve okuma B2, konuşma ve yazma B1.</p></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="section-title">Mesai dışında</h2>
+      <div class="off">
+        <div class="portrait"><img src="/assets/portrait.png" alt="Taha Kerem Eriş'in portresi" width="250" height="250" loading="lazy"></div>
+        <div>
+          <p>Garajda arabamla uğraşmayı seviyorum: kule gergisi taktım, performans yazılımları denedim.</p>
+          <p>Masamda DAC ve amfi var, pasif hoparlörleri modifiye ediyorum, DSP ile oynuyorum. Kendi elektronik projelerimi de yapıyorum.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="keel" id="iletisim">
+  <h2>Bana buradan ulaşabilirsin.</h2>
+  <a class="email" href="mailto:tahakeremeris@hotmail.com">tahakeremeris@hotmail.com</a>
+  <div class="contact-links">
+    <a class="btn" href="/assets/taha-kerem-eris-cv.pdf">CV'yi indir (PDF)</a>
+    <a href="https://www.linkedin.com/in/tahakerem/" rel="me noopener">LinkedIn</a>
+    <a href="https://github.com/TahaKeremEris" rel="me noopener">GitHub</a>
+  </div>
+  <div class="colophon">
+    <span>© <span data-year>2026</span> Taha Kerem Eriş</span>
+    <span>HTML, CSS ve WebGL2 ile yapıldı. <a href="https://github.com/TahaKeremEris/TahaKeremEris.github.io" rel="noopener">Kaynak kodu</a></span>
+  </div>
+</footer>
+
+<noscript><style>.dive{display:none}.hero{position:relative}.controls,.instrument-readout{display:none}.instrument{min-height:0;background:var(--deep)}</style></noscript>
+<script type="module" src="/assets/site.js"></script>
+</body>
+</html>
